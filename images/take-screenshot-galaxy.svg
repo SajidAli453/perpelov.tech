@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="A phone showing a message on its screen, next to the same phone showing the screenshot saved in the Gallery">
+  <rect width="800" height="450" fill="#eaf3fb"/>
+  <rect x="120" y="40" width="220" height="370" rx="22" fill="#1f3a5f"/>
+  <rect x="134" y="56" width="192" height="338" rx="12" fill="#f5f7f9"/>
+  <rect x="152" y="76" width="156" height="52" rx="10" fill="#dce9f5"/>
+  <rect x="164" y="88" width="132" height="10" rx="5" fill="#5a6b7d"/>
+  <rect x="164" y="106" width="96" height="10" rx="5" fill="#9fb2c3"/>
+  <rect x="152" y="146" width="156" height="10" rx="5" fill="#5a6b7d"/>
+  <rect x="152" y="164" width="156" height="10" rx="5" fill="#9fb2c3"/>
+  <rect x="152" y="182" width="110" height="10" rx="5" fill="#9fb2c3"/>
+  <rect x="152" y="250" width="156" height="30" rx="15" fill="#2e7d32"/>
+  <text x="230" y="271" font-family="sans-serif" font-size="16" fill="#ffffff" text-anchor="middle">Message</text>
+  <text x="230" y="330" font-family="sans-serif" font-size="15" fill="#5a6b7d" text-anchor="middle">Your screen</text>
+  <path d="M 380 225 L 420 225 M 400 205 L 400 245" stroke="#f2b705" stroke-width="5" stroke-linecap="round"/>
+  <rect x="460" y="40" width="220" height="370" rx="22" fill="#1f3a5f"/>
+  <rect x="474" y="56" width="192" height="338" rx="12" fill="#f5f7f9"/>
+  <rect x="492" y="76" width="156" height="120" rx="10" fill="#dce9f5"/>
+  <rect x="504" y="88" width="132" height="10" rx="5" fill="#5a6b7d"/>
+  <rect x="504" y="106" width="96" height="10" rx="5" fill="#9fb2c3"/>
+  <rect x="504" y="146" width="132" height="10" rx="5" fill="#5a6b7d"/>
+  <rect x="504" y="164" width="96" height="10" rx="5" fill="#9fb2c3"/>
+  <rect x="492" y="214" width="156" height="30" rx="15" fill="#2e7d32"/>
+  <text x="570" y="235" font-family="sans-serif" font-size="16" fill="#ffffff" text-anchor="middle">Saved</text>
+  <text x="570" y="330" font-family="sans-serif" font-size="15" fill="#5a6b7d" text-anchor="middle">Screenshot in Gallery</text>
+  <text x="570" y="360" font-family="sans-serif" font-size="13" fill="#8a9aa8" text-anchor="middle">Ready to send to family</text>
+</svg>
