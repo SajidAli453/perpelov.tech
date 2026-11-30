@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="A Galaxy phone showing a grid of app icons, with one app being held down and an Uninstall button appearing beside it">
+  <rect width="800" height="450" fill="#eaf3fb"/>
+  <rect x="110" y="40" width="220" height="370" rx="22" fill="#1f3a5f"/>
+  <rect x="124" y="56" width="192" height="338" rx="12" fill="#f5f7f9"/>
+  <g>
+    <rect x="142" y="76" width="48" height="48" rx="12" fill="#dce9f5"/>
+    <rect x="196" y="76" width="48" height="48" rx="12" fill="#dce9f5"/>
+    <rect x="250" y="76" width="48" height="48" rx="12" fill="#f2b705"/>
+    <rect x="142" y="138" width="48" height="48" rx="12" fill="#dce9f5"/>
+    <rect x="196" y="138" width="48" height="48" rx="12" fill="#dce9f5"/>
+    <rect x="250" y="138" width="48" height="48" rx="12" fill="#dce9f5"/>
+    <rect x="142" y="200" width="48" height="48" rx="12" fill="#dce9f5"/>
+    <rect x="196" y="200" width="48" height="48" rx="12" fill="#dce9f5"/>
+    <rect x="250" y="200" width="48" height="48" rx="12" fill="#dce9f5"/>
+  </g>
+  <circle cx="274" cy="100" r="16" fill="#ffffff" stroke="#f2b705" stroke-width="3"/>
+  <text x="274" y="107" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1f3a5f" text-anchor="middle">✓</text>
+  <text x="220" y="300" font-family="sans-serif" font-size="15" fill="#5a6b7d" text-anchor="middle">Press and hold the app</text>
+  <text x="220" y="330" font-family="sans-serif" font-size="15" fill="#5a6b7d" text-anchor="middle">you do not use</text>
+  <rect x="440" y="120" width="250" height="210" rx="14" fill="#ffffff" stroke="#dce9f5" stroke-width="2"/>
+  <text x="565" y="162" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Game App</text>
+  <rect x="470" y="182" width="190" height="42" rx="10" fill="#eaf3fb"/>
+  <text x="565" y="209" font-family="sans-serif" font-size="16" fill="#5a6b7d" text-anchor="middle">App info</text>
+  <rect x="470" y="236" width="190" height="42" rx="10" fill="#b71c1c"/>
+  <text x="565" y="263" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Uninstall</text>
+  <text x="565" y="306" font-family="sans-serif" font-size="14" fill="#5a6b7d" text-anchor="middle">Tap Uninstall, then OK</text>
+</svg>
