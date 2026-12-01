@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="A Galaxy phone showing the Quick settings panel, with the Screen recorder button highlighted and a small red recording dot at the top of the screen">
+  <rect width="800" height="450" fill="#eaf3fb"/>
+  <rect x="110" y="40" width="220" height="370" rx="22" fill="#1f3a5f"/>
+  <rect x="124" y="56" width="192" height="338" rx="12" fill="#f5f7f9"/>
+  <g>
+    <rect x="142" y="76" width="48" height="48" rx="24" fill="#dce9f5"/>
+    <rect x="196" y="76" width="48" height="48" rx="24" fill="#dce9f5"/>
+    <rect x="250" y="76" width="48" height="48" rx="24" fill="#f2b705"/>
+    <rect x="142" y="138" width="48" height="48" rx="24" fill="#dce9f5"/>
+    <rect x="196" y="138" width="48" height="48" rx="24" fill="#dce9f5"/>
+    <rect x="250" y="138" width="48" height="48" rx="24" fill="#dce9f5"/>
+  </g>
+  <circle cx="274" cy="100" r="10" fill="#b71c1c"/>
+  <circle cx="274" cy="100" r="4" fill="#ffffff"/>
+  <text x="220" y="200" font-family="sans-serif" font-size="15" fill="#5a6b7d" text-anchor="middle">Tap Screen recorder</text>
+  <text x="220" y="230" font-family="sans-serif" font-size="15" fill="#5a6b7d" text-anchor="middle">to film your screen</text>
+  <circle cx="220" cy="300" r="26" fill="#b71c1c"/>
+  <circle cx="220" cy="300" r="10" fill="#ffffff"/>
+  <text x="220" y="352" font-family="sans-serif" font-size="15" fill="#5a6b7d" text-anchor="middle">Recording… tap the square</text>
+  <text x="220" y="378" font-family="sans-serif" font-size="15" fill="#5a6b7d" text-anchor="middle">to stop</text>
+  <rect x="440" y="120" width="250" height="210" rx="14" fill="#ffffff" stroke="#dce9f5" stroke-width="2"/>
+  <text x="565" y="162" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Screen recorder</text>
+  <rect x="470" y="182" width="190" height="42" rx="10" fill="#eaf3fb"/>
+  <text x="565" y="209" font-family="sans-serif" font-size="16" fill="#5a6b7d" text-anchor="middle">No sound</text>
+  <rect x="470" y="236" width="190" height="42" rx="10" fill="#eaf3fb"/>
+  <text x="565" y="263" font-family="sans-serif" font-size="16" fill="#5a6b7d" text-anchor="middle">Media sounds</text>
+  <rect x="470" y="290" width="190" height="42" rx="10" fill="#1f3a5f"/>
+  <text x="565" y="317" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Start recording</text>
+</svg>
