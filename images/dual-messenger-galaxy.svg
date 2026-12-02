@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="A Galaxy phone showing two WhatsApp icons side by side, the second one marked with a small orange badge, next to a Settings card showing Advanced features and Dual Messenger">
+  <rect width="800" height="450" fill="#eaf3fb"/>
+  <rect x="90" y="40" width="220" height="370" rx="22" fill="#1f3a5f"/>
+  <rect x="104" y="56" width="192" height="338" rx="12" fill="#f5f7f9"/>
+  <circle cx="160" cy="120" r="34" fill="#25d366"/>
+  <path d="M160 102 c-10 0 -18 8 -18 17 c0 3 1 6 3 9 l-3 10 l10 -3 c3 2 6 3 8 3 c10 0 18 -8 18 -17 s-8 -18 -18 -18 z" fill="#ffffff"/>
+  <circle cx="240" cy="120" r="34" fill="#25d366"/>
+  <path d="M240 102 c-10 0 -18 8 -18 17 c0 3 1 6 3 9 l-3 10 l10 -3 c3 2 6 3 8 3 c10 0 18 -8 18 -17 s-8 -18 -18 -18 z" fill="#ffffff"/>
+  <circle cx="268" cy="146" r="13" fill="#f2790f" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="264" cy="146" r="4.5" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="272" cy="146" r="4.5" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <text x="200" y="210" font-family="sans-serif" font-size="15" fill="#5a6b7d" text-anchor="middle">Your WhatsApp</text>
+  <text x="200" y="232" font-family="sans-serif" font-size="15" fill="#5a6b7d" text-anchor="middle">and a second one</text>
+  <text x="200" y="290" font-family="sans-serif" font-size="15" fill="#5a6b7d" text-anchor="middle">The orange badge marks</text>
+  <text x="200" y="312" font-family="sans-serif" font-size="15" fill="#5a6b7d" text-anchor="middle">the second WhatsApp</text>
+  <rect x="420" y="100" width="290" height="250" rx="14" fill="#ffffff" stroke="#dce9f5" stroke-width="2"/>
+  <text x="565" y="142" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Settings</text>
+  <rect x="450" y="162" width="230" height="42" rx="10" fill="#eaf3fb"/>
+  <text x="565" y="189" font-family="sans-serif" font-size="16" fill="#5a6b7d" text-anchor="middle">Advanced features</text>
+  <rect x="450" y="216" width="230" height="42" rx="10" fill="#eaf3fb"/>
+  <text x="565" y="243" font-family="sans-serif" font-size="16" fill="#5a6b7d" text-anchor="middle">Dual Messenger</text>
+  <rect x="450" y="272" width="230" height="42" rx="10" fill="#eaf3fb"/>
+  <text x="565" y="299" font-family="sans-serif" font-size="16" fill="#5a6b7d" text-anchor="middle">WhatsApp</text>
+  <rect x="628" y="282" width="34" height="20" rx="10" fill="#25d366"/>
+  <circle cx="654" cy="292" r="7" fill="#ffffff"/>
+</svg>
