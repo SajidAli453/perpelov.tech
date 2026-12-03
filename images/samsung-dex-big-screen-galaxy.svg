@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="A Galaxy phone connected to a large TV screen showing a desktop with app icons and a taskbar at the bottom">
+  <rect width="800" height="450" fill="#eaf3fb"/>
+  <rect x="60" y="70" width="430" height="250" rx="12" fill="#1f3a5f"/>
+  <rect x="72" y="82" width="406" height="226" rx="6" fill="#f5f7f9"/>
+  <rect x="72" y="82" width="406" height="40" rx="6" fill="#dce9f5"/>
+  <circle cx="96" cy="102" r="7" fill="#e2574c"/>
+  <circle cx="118" cy="102" r="7" fill="#f2b705"/>
+  <circle cx="140" cy="102" r="7" fill="#25d366"/>
+  <rect x="92" y="142" width="70" height="70" rx="12" fill="#25d366"/>
+  <text x="127" y="184" font-family="sans-serif" font-size="15" fill="#ffffff" text-anchor="middle">Photos</text>
+  <rect x="182" y="142" width="70" height="70" rx="12" fill="#2e86de"/>
+  <text x="217" y="184" font-family="sans-serif" font-size="15" fill="#ffffff" text-anchor="middle">Video</text>
+  <rect x="272" y="142" width="70" height="70" rx="12" fill="#f2790f"/>
+  <text x="307" y="184" font-family="sans-serif" font-size="15" fill="#ffffff" text-anchor="middle">Calls</text>
+  <rect x="362" y="142" width="70" height="70" rx="12" fill="#8e44ad"/>
+  <text x="397" y="184" font-family="sans-serif" font-size="15" fill="#ffffff" text-anchor="middle">Mail</text>
+  <rect x="72" y="272" width="406" height="36" rx="6" fill="#1f3a5f"/>
+  <circle cx="96" cy="290" r="9" fill="#ffffff"/>
+  <circle cx="128" cy="290" r="9" fill="#25d366"/>
+  <circle cx="160" cy="290" r="9" fill="#2e86de"/>
+  <text x="440" y="292" font-family="sans-serif" font-size="13" fill="#ffffff" text-anchor="end">Your phone, on the big screen</text>
+  <rect x="580" y="150" width="130" height="240" rx="18" fill="#1f3a5f"/>
+  <rect x="590" y="162" width="110" height="216" rx="10" fill="#f5f7f9"/>
+  <circle cx="645" cy="210" r="24" fill="#25d366"/>
+  <text x="645" y="262" font-family="sans-serif" font-size="13" fill="#5a6b7d" text-anchor="middle">Your Galaxy</text>
+  <text x="645" y="282" font-family="sans-serif" font-size="13" fill="#5a6b7d" text-anchor="middle">phone</text>
+  <text x="645" y="330" font-family="sans-serif" font-size="13" fill="#5a6b7d" text-anchor="middle">DeX turns it</text>
+  <text x="645" y="350" font-family="sans-serif" font-size="13" fill="#5a6b7d" text-anchor="middle">into a computer</text>
+  <path d="M570 260 C 520 260 510 230 470 220" fill="none" stroke="#2e86de" stroke-width="3" stroke-dasharray="8 6"/>
+</svg>
