@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Two Galaxy phones side by side: the left one shows a crowded screen of small icons, the right one shows Easy Mode with a few large icons and big bold text">
+  <rect width="800" height="450" fill="#eaf3fb"/>
+  <text x="400" y="46" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Easy Mode: bigger, simpler, calmer</text>
+  <rect x="90" y="80" width="220" height="330" rx="18" fill="#5a6b7d"/>
+  <rect x="100" y="92" width="200" height="306" rx="10" fill="#f5f7f9"/>
+  <g fill="#8fa3b5">
+    <rect x="112" y="106" width="34" height="34" rx="8"/>
+    <rect x="158" y="106" width="34" height="34" rx="8"/>
+    <rect x="204" y="106" width="34" height="34" rx="8"/>
+    <rect x="250" y="106" width="34" height="34" rx="8"/>
+    <rect x="112" y="152" width="34" height="34" rx="8"/>
+    <rect x="158" y="152" width="34" height="34" rx="8"/>
+    <rect x="204" y="152" width="34" height="34" rx="8"/>
+    <rect x="250" y="152" width="34" height="34" rx="8"/>
+    <rect x="112" y="198" width="34" height="34" rx="8"/>
+    <rect x="158" y="198" width="34" height="34" rx="8"/>
+    <rect x="204" y="198" width="34" height="34" rx="8"/>
+    <rect x="250" y="198" width="34" height="34" rx="8"/>
+    <rect x="112" y="244" width="34" height="34" rx="8"/>
+    <rect x="158" y="244" width="34" height="34" rx="8"/>
+    <rect x="204" y="244" width="34" height="34" rx="8"/>
+    <rect x="250" y="244" width="34" height="34" rx="8"/>
+  </g>
+  <text x="200" y="316" font-family="sans-serif" font-size="13" fill="#5a6b7d" text-anchor="middle">Small words,</text>
+  <text x="200" y="336" font-family="sans-serif" font-size="13" fill="#5a6b7d" text-anchor="middle">crowded screen</text>
+  <text x="200" y="382" font-family="sans-serif" font-size="15" font-weight="bold" fill="#5a6b7d" text-anchor="middle">Before</text>
+  <rect x="490" y="80" width="220" height="330" rx="18" fill="#1f3a5f"/>
+  <rect x="500" y="92" width="200" height="306" rx="10" fill="#ffffff"/>
+  <rect x="516" y="108" width="168" height="72" rx="12" fill="#25d366"/>
+  <text x="600" y="138" font-family="sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">Call</text>
+  <text x="600" y="166" font-family="sans-serif" font-size="16" fill="#ffffff" text-anchor="middle">Maryam</text>
+  <rect x="516" y="196" width="168" height="72" rx="12" fill="#2e86de"/>
+  <text x="600" y="226" font-family="sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">Messages</text>
+  <text x="600" y="254" font-family="sans-serif" font-size="16" fill="#ffffff" text-anchor="middle">2 new</text>
+  <rect x="516" y="284" width="168" height="72" rx="12" fill="#f2790f"/>
+  <text x="600" y="314" font-family="sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">Camera</text>
+  <text x="600" y="342" font-family="sans-serif" font-size="16" fill="#ffffff" text-anchor="middle">Take a photo</text>
+  <text x="600" y="382" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Easy Mode</text>
+  <path d="M330 250 C 380 250 400 250 470 250" fill="none" stroke="#2e86de" stroke-width="4" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#2e86de"/>
+    </marker>
+  </defs>
+</svg>
