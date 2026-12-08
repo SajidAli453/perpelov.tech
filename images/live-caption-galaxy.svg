@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="A Galaxy phone playing a video, with a black caption box below it showing the words being spoken in large white letters">
+  <rect width="800" height="450" fill="#eaf3fb"/>
+  <text x="400" y="46" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Live Caption: read what you hear</text>
+  <rect x="120" y="80" width="280" height="210" rx="18" fill="#1f3a5f"/>
+  <rect x="132" y="92" width="256" height="186" rx="10" fill="#2b4a6b"/>
+  <circle cx="260" cy="160" r="42" fill="#ffffff" opacity="0.9"/>
+  <polygon points="248,140 248,180 282,160" fill="#1f3a5f"/>
+  <text x="260" y="240" font-family="sans-serif" font-size="15" fill="#c7d6e2" text-anchor="middle">A video message plays…</text>
+  <rect x="120" y="310" width="280" height="56" rx="10" fill="#111111"/>
+  <text x="260" y="334" font-family="sans-serif" font-size="19" font-weight="bold" fill="#ffffff" text-anchor="middle">“Look what I made</text>
+  <text x="260" y="356" font-family="sans-serif" font-size="19" font-weight="bold" fill="#ffffff" text-anchor="middle">at school today!”</text>
+  <text x="260" y="402" font-family="sans-serif" font-size="15" font-weight="bold" fill="#5a6b7d" text-anchor="middle">…and the words appear on screen</text>
+  <g stroke="#1f3a5f" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M480 130 Q500 160 480 190"/>
+    <path d="M505 115 Q535 160 505 205"/>
+    <path d="M530 100 Q570 160 530 220"/>
+  </g>
+  <rect x="560" y="120" width="150" height="90" rx="10" fill="#ffffff" stroke="#c7d6e2" stroke-width="2"/>
+  <text x="635" y="152" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Aa</text>
+  <text x="635" y="182" font-family="sans-serif" font-size="13" fill="#5a6b7d" text-anchor="middle">Bigger words,</text>
+  <text x="635" y="200" font-family="sans-serif" font-size="13" fill="#5a6b7d" text-anchor="middle">clear to read</text>
+  <text x="635" y="252" font-family="sans-serif" font-size="15" font-weight="bold" fill="#5a6b7d" text-anchor="middle">One tap on or off</text>
+</svg>
