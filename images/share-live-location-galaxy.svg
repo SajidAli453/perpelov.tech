@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="A map with a blue dot showing a person's position on a road, and a small family photo at the side showing that his daughter can see where he is">
+  <rect width="800" height="450" fill="#eaf3fb"/>
+  <text x="400" y="46" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Share your location with family</text>
+  <rect x="60" y="80" width="460" height="300" rx="18" fill="#ffffff"/>
+  <rect x="60" y="80" width="460" height="300" rx="18" fill="none" stroke="#b9cfe2" stroke-width="2"/>
+  <path d="M 80 320 C 180 260 220 300 300 220 C 360 160 430 200 500 140" fill="none" stroke="#9db8cc" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 80 380 L 80 80 M 520 80 L 520 380" fill="none" stroke="#dce8f2" stroke-width="2"/>
+  <path d="M 60 180 L 520 180 M 60 280 L 520 280" fill="none" stroke="#dce8f2" stroke-width="2"/>
+  <circle cx="290" cy="230" r="16" fill="#1a73e8"/>
+  <circle cx="290" cy="230" r="30" fill="#1a73e8" opacity="0.25"/>
+  <text x="290" y="180" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1f3a5f" text-anchor="middle">You are here</text>
+  <path d="M 470 130 c -12 0 -20 9 -20 20 c 0 15 20 32 20 32 c 0 0 20 -17 20 -32 c 0 -11 -8 -20 -20 -20 z" fill="#d93025"/>
+  <circle cx="470" cy="150" r="7" fill="#ffffff"/>
+  <text x="470" y="205" font-family="sans-serif" font-size="15" fill="#1f3a5f" text-anchor="middle">The park</text>
+  <rect x="560" y="120" width="180" height="220" rx="14" fill="#1f3a5f"/>
+  <rect x="572" y="132" width="156" height="196" rx="10" fill="#2b4a6b"/>
+  <circle cx="650" cy="180" r="26" fill="#ffffff" opacity="0.9"/>
+  <text x="650" y="190" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1f3a5f" text-anchor="middle">S</text>
+  <text x="650" y="235" font-family="sans-serif" font-size="16" fill="#ffffff" text-anchor="middle">Sana can see</text>
+  <text x="650" y="258" font-family="sans-serif" font-size="16" fill="#ffffff" text-anchor="middle">where you are</text>
+  <circle cx="650" cy="300" r="9" fill="#1a73e8"/>
+  <text x="650" y="304" font-family="sans-serif" font-size="11" fill="#ffffff" text-anchor="middle">•</text>
+  <text x="400" y="420" font-family="sans-serif" font-size="16" fill="#1f3a5f" text-anchor="middle">Only the family you choose can see your dot — and only while you share it.</text>
+</svg>
