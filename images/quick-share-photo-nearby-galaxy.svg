@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Two phones side by side with a photo flying between them on a curved arrow, showing a picture moving from one phone to the other without a cable">
+  <rect width="800" height="450" fill="#eaf3fb"/>
+  <text x="400" y="46" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Send a photo to the phone next to you</text>
+  <rect x="90" y="110" width="170" height="260" rx="18" fill="#1f3a5f"/>
+  <rect x="102" y="122" width="146" height="236" rx="10" fill="#ffffff"/>
+  <rect x="118" y="140" width="114" height="86" rx="8" fill="#8ecae6"/>
+  <circle cx="175" cy="176" r="22" fill="#ffb703"/>
+  <path d="M 118 226 L 155 189 L 185 219 L 205 199 L 232 226 Z" fill="#2b4a6b"/>
+  <text x="175" y="262" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Your phone</text>
+  <text x="175" y="286" font-family="sans-serif" font-size="14" fill="#1f3a5f" text-anchor="middle">The birthday photo</text>
+  <rect x="540" y="110" width="170" height="260" rx="18" fill="#1f3a5f"/>
+  <rect x="552" y="122" width="146" height="236" rx="10" fill="#ffffff"/>
+  <rect x="568" y="140" width="114" height="86" rx="8" fill="#8ecae6"/>
+  <circle cx="625" cy="176" r="22" fill="#ffb703"/>
+  <path d="M 568 226 L 605 189 L 635 219 L 655 199 L 682 226 Z" fill="#2b4a6b"/>
+  <text x="625" y="262" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Their phone</text>
+  <text x="625" y="286" font-family="sans-serif" font-size="14" fill="#1f3a5f" text-anchor="middle">Photo arrives here</text>
+  <path d="M 285 200 C 340 150 460 150 515 200" fill="none" stroke="#1a73e8" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 8"/>
+  <path d="M 505 188 L 522 202 L 503 214 Z" fill="#1a73e8"/>
+  <text x="400" y="155" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a73e8" text-anchor="middle">Quick Share</text>
+  <text x="400" y="420" font-family="sans-serif" font-size="16" fill="#1f3a5f" text-anchor="middle">No cable, no message — the photo arrives in a few seconds.</text>
+</svg>
