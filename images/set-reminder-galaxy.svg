@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="A phone showing a bell and the words Ring your sister at six in the evening, with a clock beside it">
+  <rect width="800" height="450" fill="#eaf3fb"/>
+  <text x="400" y="46" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Your phone remembers for you</text>
+  <rect x="240" y="80" width="220" height="330" rx="22" fill="#1f3a5f"/>
+  <rect x="254" y="94" width="192" height="302" rx="12" fill="#ffffff"/>
+  <circle cx="350" cy="160" r="34" fill="#ffb703"/>
+  <path d="M350 132 a26 26 0 0 1 26 26 c0 16 6 22 10 26 h-72 c4-4 10-10 10-26 a26 26 0 0 1 26-26z" fill="#1f3a5f"/>
+  <circle cx="350" cy="194" r="7" fill="#1f3a5f"/>
+  <text x="350" y="240" font-family="sans-serif" font-size="21" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Ring your sister</text>
+  <text x="350" y="272" font-family="sans-serif" font-size="17" fill="#2b4a6b" text-anchor="middle">Today, 6:00 PM</text>
+  <rect x="286" y="300" width="128" height="40" rx="20" fill="#2b7a3d"/>
+  <text x="350" y="327" font-family="sans-serif" font-size="17" font-weight="bold" fill="#ffffff" text-anchor="middle">Complete</text>
+  <rect x="286" y="352" width="128" height="34" rx="17" fill="#eaf3fb"/>
+  <text x="350" y="375" font-family="sans-serif" font-size="15" fill="#1f3a5f" text-anchor="middle">Snooze</text>
+  <circle cx="620" cy="215" r="85" fill="#ffffff" stroke="#1f3a5f" stroke-width="8"/>
+  <line x1="620" y1="215" x2="620" y2="155" stroke="#1f3a5f" stroke-width="8" stroke-linecap="round"/>
+  <line x1="620" y1="215" x2="665" y2="240" stroke="#ffb703" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="620" cy="215" r="9" fill="#1f3a5f"/>
+  <text x="620" y="345" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1f3a5f" text-anchor="middle">At the time you choose</text>
+  <text x="150" y="215" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Write it once,</text>
+  <text x="150" y="242" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1f3a5f" text-anchor="middle">forget it safely</text>
+</svg>
