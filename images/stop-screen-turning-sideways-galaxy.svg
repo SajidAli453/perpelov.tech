@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Three Quick Settings buttons: Auto rotate lit up, Portrait locked upright, and Landscape locked sideways">
+  <rect width="800" height="450" fill="#eaf3fb"/>
+  <text x="400" y="52" font-family="sans-serif" font-size="27" font-weight="bold" fill="#1f3a5f" text-anchor="middle">One button controls the turning</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <circle cx="180" cy="180" r="62" fill="#2f6fd0"/>
+    <rect x="162" y="146" width="36" height="58" rx="6" fill="none" stroke="#ffffff" stroke-width="5"/>
+    <path d="M 128 150 A 58 58 0 0 1 196 122" fill="none" stroke="#ffffff" stroke-width="5"/>
+    <path d="M 232 212 A 58 58 0 0 1 164 238" fill="none" stroke="#ffffff" stroke-width="5"/>
+    <text x="180" y="282" font-size="21" font-weight="bold" fill="#1f3a5f">Auto rotate</text>
+    <text x="180" y="312" font-size="18" fill="#1f3a5f">Lit up: free to turn</text>
+    <circle cx="400" cy="180" r="62" fill="#9aa7b4"/>
+    <rect x="378" y="140" width="44" height="76" rx="7" fill="none" stroke="#ffffff" stroke-width="5"/>
+    <rect x="388" y="172" width="24" height="20" rx="3" fill="#ffffff"/>
+    <path d="M 392 172 v-8 a8 8 0 0 1 16 0 v8" fill="none" stroke="#ffffff" stroke-width="5"/>
+    <text x="400" y="282" font-size="21" font-weight="bold" fill="#1f3a5f">Portrait</text>
+    <text x="400" y="312" font-size="18" fill="#1f3a5f">Grey: locked upright</text>
+    <rect x="532" y="118" width="176" height="124" rx="14" fill="#ffe9a8"/>
+    <circle cx="620" cy="180" r="62" fill="#9aa7b4"/>
+    <rect x="582" y="158" width="76" height="44" rx="7" fill="none" stroke="#ffffff" stroke-width="5"/>
+    <rect x="608" y="172" width="24" height="20" rx="3" fill="#ffffff"/>
+    <path d="M 612 172 v-8 a8 8 0 0 1 16 0 v8" fill="none" stroke="#ffffff" stroke-width="5"/>
+    <text x="620" y="282" font-size="21" font-weight="bold" fill="#1f3a5f">Landscape</text>
+    <text x="620" y="312" font-size="18" fill="#1f3a5f">Grey: locked sideways</text>
+  </g>
+  <text x="400" y="392" font-family="sans-serif" font-size="20" fill="#1f3a5f" text-anchor="middle">For reading, you want Portrait</text>
+</svg>
