@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="A small Samsung Galaxy keyboard next to a taller keyboard with bigger keys">
+  <rect width="800" height="450" fill="#eaf3fb"/>
+  <text x="400" y="52" font-family="sans-serif" font-size="27" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Bigger keys, fewer wrong letters</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="110" y="100" width="170" height="220" rx="16" fill="#1f3a5f"/>
+    <g fill="#ffffff" font-size="16">
+      <rect x="126" y="220" width="34" height="24" rx="5"/><rect x="168" y="220" width="34" height="24" rx="5"/><rect x="210" y="220" width="34" height="24" rx="5"/>
+      <rect x="126" y="252" width="34" height="24" rx="5"/><rect x="168" y="252" width="34" height="24" rx="5"/><rect x="210" y="252" width="34" height="24" rx="5"/>
+      <rect x="126" y="284" width="118" height="24" rx="5"/>
+    </g>
+    <text x="195" y="356" font-size="21" font-weight="bold" fill="#1f3a5f">Before</text>
+    <text x="195" y="384" font-size="18" fill="#1f3a5f">Small, cramped keys</text>
+    <rect x="500" y="100" width="170" height="220" rx="16" fill="#2f6fd0"/>
+    <g fill="#ffffff" font-size="20" font-weight="bold">
+      <rect x="516" y="168" width="40" height="38" rx="6"/><rect x="565" y="168" width="40" height="38" rx="6"/><rect x="614" y="168" width="40" height="38" rx="6"/>
+      <rect x="516" y="214" width="40" height="38" rx="6"/><rect x="565" y="214" width="40" height="38" rx="6"/><rect x="614" y="214" width="40" height="38" rx="6"/>
+      <rect x="516" y="260" width="138" height="38" rx="6"/>
+    </g>
+    <g fill="#1f3a5f" font-size="20" font-weight="bold">
+      <text x="536" y="193">Q</text><text x="585" y="193">W</text><text x="634" y="193">E</text>
+      <text x="536" y="239">A</text><text x="585" y="239">S</text><text x="634" y="239">D</text>
+    </g>
+    <text x="585" y="356" font-size="21" font-weight="bold" fill="#1f3a5f">After</text>
+    <text x="585" y="384" font-size="18" fill="#1f3a5f">Taller, easier keys</text>
+  </g>
+</svg>
