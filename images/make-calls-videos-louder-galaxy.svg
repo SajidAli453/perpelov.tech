@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="A Samsung Galaxy with separate volume sliders for calls, videos and ringtones">
+  <rect width="800" height="450" fill="#eaf3fb"/>
+  <text x="400" y="52" font-family="sans-serif" font-size="27" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Make calls and videos louder</text>
+  <g font-family="sans-serif">
+    <rect x="110" y="90" width="220" height="300" rx="20" fill="#1f3a5f"/>
+    <rect x="128" y="118" width="184" height="220" rx="10" fill="#ffffff"/>
+    <text x="220" y="155" font-size="19" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Volume</text>
+    <text x="150" y="190" font-size="15" fill="#1f3a5f">Calls</text>
+    <rect x="150" y="200" width="140" height="10" rx="5" fill="#d7e5f5"/><rect x="150" y="200" width="110" height="10" rx="5" fill="#2f6fd0"/>
+    <text x="150" y="238" font-size="15" fill="#1f3a5f">Videos</text>
+    <rect x="150" y="248" width="140" height="10" rx="5" fill="#d7e5f5"/><rect x="150" y="248" width="125" height="10" rx="5" fill="#2f6fd0"/>
+    <text x="150" y="286" font-size="15" fill="#1f3a5f">Ringtone</text>
+    <rect x="150" y="296" width="140" height="10" rx="5" fill="#d7e5f5"/><rect x="150" y="296" width="80" height="10" rx="5" fill="#2f6fd0"/>
+    <text x="220" y="418" font-size="20" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Your Galaxy</text>
+    <g font-size="21" font-weight="bold" fill="#1f3a5f">
+      <text x="400" y="150">Start the sound first</text>
+      <text x="400" y="205">Then press Volume Up</text>
+      <text x="400" y="260">Each sound has its own slider</text>
+    </g>
+    <g fill="#2f6fd0">
+      <circle cx="382" cy="142" r="7"/><circle cx="382" cy="197" r="7"/><circle cx="382" cy="252" r="7"/>
+    </g>
+    <rect x="400" y="300" width="300" height="64" rx="14" fill="#ffffff" stroke="#b9cfe6"/>
+    <text x="550" y="328" font-size="19" font-weight="bold" fill="#1f3a5f" text-anchor="middle">Loud ring, quiet video?</text>
+    <text x="550" y="352" font-size="16" fill="#1f3a5f" text-anchor="middle">different sliders, easy fix</text>
+  </g>
+</svg>
